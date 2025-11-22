@@ -1,0 +1,1 @@
+g++ -Wall algorithms.cpp lab12.cpp -o lab12 -lsfml-graphics -lsfml-window -lsfml-system -lcrypto

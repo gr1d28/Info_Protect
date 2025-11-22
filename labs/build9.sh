@@ -1,0 +1,1 @@
+g++ -Wall algorithms.cpp lab8.cpp -o lab9 -lcrypto -g3

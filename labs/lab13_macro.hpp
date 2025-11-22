@@ -1,0 +1,2 @@
+#define N_LENGTH 256
+#define MESSAGE_LENGTH 64
